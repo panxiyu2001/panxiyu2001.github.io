@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xiyu Pan, PhD student at Hunan University. Research interests in large language model reasoning and computer vision.">
+  <meta name="theme-color" content="#153c55">
+  <title>Xiyu Pan | Research</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root{--ink:#172b3b;--muted:#536575;--blue:#195c83;--line:#dbe3e9;--pale:#f0f5f8;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:32px}body{margin:0;background:var(--white);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.7}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #bb6b27;outline-offset:5px;border-radius:2px}::selection{background:#d4e8f4}.skip{position:absolute;left:12px;top:-80px;background:white;padding:8px;z-index:5}.skip:focus{top:12px}.layout{max-width:1200px;margin:auto;display:grid;grid-template-columns:265px minmax(0,1fr);gap:84px;padding:64px 48px 32px}.sidebar{position:sticky;top:56px;align-self:start}.monogram{width:88px;height:88px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:white;font-family:Georgia,serif;font-size:31px;letter-spacing:2px;margin-bottom:24px}.name{font-family:Georgia,"Times New Roman",serif;font-size:32px;font-weight:400;margin:0;line-height:1.2}.role{margin:12px 0 0}.affiliation{margin:0;color:var(--muted)}.location{font-size:14px;color:var(--muted);margin:8px 0 24px}.profiles{display:flex;gap:10px;flex-wrap:wrap}.pill{border:1px solid var(--line);border-radius:5px;padding:5px 13px;font-size:14px}.orcid-mark{font-weight:700;color:#47751e;margin-right:5px}.nav{display:flex;flex-direction:column;gap:12px;margin:42px 0 0;padding:24px 0;border-top:1px solid var(--line)}.nav a{color:var(--muted)}.nav a:hover{color:var(--blue)}.sidebar-note{font-size:14px;color:var(--muted);line-height:1.6;margin-top:30px}.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:650;margin:0 0 18px}.hero h1{font:400 clamp(38px,4.3vw,56px)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.025em;margin:0 0 28px;max-width:680px}.hero h1 em{font-weight:400;color:var(--blue)}.intro{font-size:18px;color:var(--muted);max-width:670px;margin:0}.intro strong{font-weight:600;color:var(--ink)}.research-strip{margin-top:32px;border-left:3px solid var(--blue);background:var(--pale);padding:19px 24px}.research-strip p{margin:0}.research-strip .label{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin-bottom:6px}.research-strip strong{font-weight:600}.research-strip .previous{font-size:14px;color:var(--muted);margin-top:7px}section{margin-top:54px}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:8px}h2{font:400 28px/1.3 Georgia,serif;margin:0}.section-head a{font-size:14px;white-space:nowrap}.publication{padding:24px 0;border-bottom:1px solid var(--line)}.pub-meta{font-size:13px;letter-spacing:.05em;color:var(--muted);margin:0 0 9px}.pub-meta b{font-weight:650;color:var(--blue)}h3{font-size:19px;line-height:1.5;font-weight:600;margin:0}.publication h3 a{color:var(--ink)}.pub-links{display:flex;gap:20px;margin-top:12px;font-size:14px}.education{display:grid;grid-template-columns:112px minmax(0,1fr);gap:20px;padding:23px 0;border-bottom:1px solid var(--line)}.date{font-size:14px;color:var(--muted);padding-top:3px}.education h3{font-size:17px}.education p{color:var(--muted);margin:4px 0 0;font-size:15px}.projects{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}.project{border:1px solid var(--line);border-radius:6px;padding:23px}.project h3{font-family:ui-monospace,monospace;font-size:18px}.project p{color:var(--muted);font-size:15px;line-height:1.6;margin:10px 0 16px}.project>a{font-size:14px}.footer{margin:52px 0 0;padding:22px 0 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+    @media(min-width:1050px){.hero{padding-top:5px}}
+    @media(max-width:900px){.layout{gap:40px;padding:40px 28px;grid-template-columns:210px minmax(0,1fr)}.hero h1{font-size:41px}.projects{grid-template-columns:1fr}}
+    @media(max-width:650px){.layout{display:block;padding:28px 22px}.sidebar{position:static}.monogram{width:64px;height:64px;font-size:24px;margin-bottom:16px}.name{font-size:30px}.sidebar-note{display:none}.location{margin-bottom:16px}.nav{flex-direction:row;flex-wrap:wrap;gap:12px 22px;margin:26px 0 32px;padding:17px 0;border-bottom:1px solid var(--line);font-size:14px}.hero h1{font-size:40px}.intro{font-size:17px}.research-strip{padding:17px 18px}section{margin-top:40px}.section-head{flex-wrap:wrap;gap:8px}.education{grid-template-columns:1fr;gap:3px}.projects{grid-template-columns:1fr}.footer{margin-top:36px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{.layout{display:block;padding:0}.sidebar{position:static}.monogram,.nav,.sidebar-note,.skip{display:none}a{color:inherit}.hero{margin-top:30px}.hero h1{font-size:32px}.publication,.education,.project{break-inside:avoid}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="layout">
+  <aside class="sidebar" aria-label="Profile">
+    <div class="monogram" aria-hidden="true">XP</div>
+    <p class="name">Xiyu Pan</p>
+    <p class="role">PhD Student</p>
+    <p class="affiliation">Hunan University</p>
+    <p class="location">Changsha, China</p>
+    <div class="profiles">
+      <a class="pill" href="https://github.com/panxiyu2001">GitHub</a>
+      <a class="pill" href="https://orcid.org/0009-0002-7301-8853"><span class="orcid-mark" aria-hidden="true">iD</span>ORCID</a>
+    </div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#code">Code</a>
+    </nav>
+    <p class="sidebar-note">Large language model reasoning<br>Computer vision</p>
+  </aside>
+  <main id="main">
+    <header class="hero" id="about">
+      <p class="eyebrow">Research · Xiyu Pan</p>
+      <h1>From visual perception<br>to <em>language reasoning.</em></h1>
+      <p class="intro">I am a <strong>PhD student at Hunan University</strong>, working on <strong>large language model reasoning</strong>. Previously, I pursued my master's studies at Central South University of Forestry and Technology, where my research focused on computer vision.</p>
+      <div class="research-strip">
+        <span class="label">Research focus</span>
+        <p><strong>Large language model reasoning</strong></p>
+        <p class="previous">Prior work: computer vision, UAV object detection and feature fusion.</p>
+      </div>
+    </header>
+    <section id="publications" aria-labelledby="pub-title">
+      <div class="section-head"><h2 id="pub-title">Publications</h2><a href="https://orcid.org/0009-0002-7301-8853">View ORCID record</a></div>
+      <article class="publication">
+        <p class="pub-meta"><b>IJCNN</b> · 2026 · Conference paper</p>
+        <h3><a href="https://doi.org/10.1109/IJCNN69854.2026.11729140">Cil-FPN: A New Paradigm for Efficient Feature Fusion for UAV Object Detection</a></h3>
+        <div class="pub-links"><a href="https://doi.org/10.1109/IJCNN69854.2026.11729140" aria-label="Cil-FPN paper DOI">Paper / DOI</a><a href="https://github.com/panxiyu2001/Cil-FPN" aria-label="Cil-FPN code on GitHub">Code</a></div>
+      </article>
+      <article class="publication">
+        <p class="pub-meta"><b>Electronics</b> · 2026 · Journal article</p>
+        <h3><a href="https://doi.org/10.3390/electronics15020449">Adaptive Edge-Aware Detection with Lightweight Multi-Scale Fusion</a></h3>
+        <div class="pub-links"><a href="https://doi.org/10.3390/electronics15020449" aria-label="Adaptive Edge-Aware Detection paper DOI">Paper / DOI</a></div>
+      </article>
+    </section>
+    <section id="education" aria-labelledby="edu-title">
+      <div class="section-head"><h2 id="edu-title">Education</h2></div>
+      <div class="education"><div class="date">2026 – Present</div><div><h3>Hunan University</h3><p>Doctoral studies · Large language model reasoning</p></div></div>
+      <div class="education"><div class="date">2023 – 2026</div><div><h3>Central South University of Forestry and Technology</h3><p>Master's studies · Computer vision</p></div></div>
+    </section>
+    <section id="code" aria-labelledby="code-title">
+      <div class="section-head"><h2 id="code-title">Code &amp; projects</h2><a href="https://github.com/panxiyu2001?tab=repositories">All repositories</a></div>
+      <div class="projects">
+        <article class="project"><h3>Cil-FPN</h3><p>Code repository for the Cil-FPN project.</p><a href="https://github.com/panxiyu2001/Cil-FPN">View repository</a></article>
+        <article class="project"><h3>DroneDEIM</h3><p>Explore the DroneDEIM project on GitHub.</p><a href="https://github.com/panxiyu2001/DroneDEIM">View repository</a></article>
+      </div>
+    </section>
+    <footer class="footer"><span>© 2026 Xiyu Pan</span><a href="https://orcid.org/0009-0002-7301-8853">ORCID: 0009-0002-7301-8853</a></footer>
+  </main>
+</div>
+</body>
+</html>
